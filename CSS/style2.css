@@ -1,0 +1,199 @@
+:root {
+                --green:#d0f01b;
+                --light-grey:#f2f2f2;
+                --black:#090908;
+                --dark-gray:#4e4e50;
+            }
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing:border-box;
+                text-decoration: none;    
+            }
+            #bag {
+                width: 60px;
+                height: 50px;
+                padding: 10px;
+            }
+            #logo {
+                text-decoration:none;
+                color: var(--black);
+                font-weight: bold;
+                font-size: 1.50rem;
+                padding: 10px;
+            }
+            #logo:hover {
+                color: peru;
+            }
+             nav {
+                text-align: center;
+                display: flex;
+                justify-content: space-between;
+             }
+            .nav-link a{
+                font-weight: bold;
+                font-size: 1rem;
+                color:black;
+                text-decoration: none;
+                padding: 10px;
+            }
+            #nav-link-container {
+                display: flex;
+                gap: 30px;
+            }
+            .nav-link a:hover {
+                color: peru;
+            }
+            header {
+                background:goldenrod;
+            }
+            #banner-about {
+                display: flex;
+                width: 90%;
+                margin:auto;
+                padding: 80px 0px;
+                align-items: center;
+                justify-content: space-between;
+                border-radius: 10px;
+            }
+            #banner-about-left {
+                width: 40%;
+            }
+            #banner-about-right {
+                width: 50%;
+            }
+            #banner-about-right img {
+                width: 80%;
+                border-radius: 20px;
+                transition: transform 0.3s ease;
+            }
+            #banner-about-right img:hover{
+                transform: translateY(-5px);
+                box-sizing: 0 10px 20px rgba(0,0,0,0.1s);
+            }
+            .dark-btn-green {
+                padding: 15px 30px;
+                font-size: 0.90rem;
+                border: none;
+                border-radius: 7px;
+                background: var(--green);
+                color: var(--green);
+                background: var(--black);
+                cursor: pointer;  
+                margin-top: 10px;  
+            }
+            .dark-btn-green:hover {
+                background:peru;
+                color: black;
+            }
+            h1 {
+                color: var(--dark-gray);
+                 font-size: 3rem;
+                font-family: Anton,sans-serif;
+                font-weight: bolder;
+                line-height: 1.1;
+            }
+            .infor-text {
+                color:white;
+                max-width: 40ch;
+                margin: 20px 0;
+            }
+            #mission-container {
+                width:80%;
+                margin: 80px auto;
+                display: flex;
+                justify-content: space-between;
+            }
+            #mission-left-container {
+                width: 40%;
+            }
+            #mission-right-container {
+                width: 50%;
+            }
+            #mission-right-container img {
+                width: 100%;
+            }
+            #mission-heading {
+                font-size: 2rem;
+                color: peru;
+                transition: transform 0.3s ease;    
+            }
+            #mission-heading:hover{
+                transform: scale(1.1);
+                color:peru;
+            }
+            #mission-subheading {
+                font-size: 2rem;
+                font-weight: 600;
+                margin: 20px 0;
+                color: var(--black);
+            }
+            #mission-infor {
+                color: var(--black);
+                width: 40ch;
+            }
+            .infor-mission {
+                color: #090908;
+                margin-bottom: 10px;
+                font-size: 1.25rem;
+            }
+            .icon-card {
+
+            }
+            .icons- img {
+               width:25px
+               height:25px;
+            }
+            .icon-heading {
+                font-weight: bold;
+                margin: 10px 0;
+                color: peru;
+            }
+            .icon-infor {
+                color:var(--dark-gray);
+                gap: 40px;
+                
+            }
+            #icons-container {
+                display: grid;
+                margin-top: 40px;
+                grid-template-columns:repeat(auto-fit,minmax(100px,1fr));
+            }
+             .social-icons{
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                font-size: 2rem;
+                color: peru;
+                margin-top: 10px;
+            }
+            .social-icons:hover {
+                color:var(--black);
+            }  
+            @media screen and (max-width:600px) {
+                #banner-about {
+                    flex-direction: column;
+                    gap: 40px;
+                }
+                #banner-about-left {
+                    width: 100%;
+                    text-align: center;
+                }
+                .infor-text {
+                    margin: 20px auto;
+                }
+                #banner-about-right{
+                    width: 100%;
+                    text-align: center;
+                }
+                #mission-container {
+                    flex-direction: column;
+                    gap: 40px;
+                }
+                #mission-left-container {
+                    width: 100%;;
+                }
+                #mission-right-container {
+                    width: 100%;
+                }
+            }
